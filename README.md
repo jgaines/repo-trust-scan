@@ -4,6 +4,16 @@ An [Agent Skill](https://agentskills.io/) for checking an unfamiliar repository 
 
 ## Install
 
+From your project directory, run:
+
+```sh
+npx skills add jgaines/repo-trust-scan --skill repo-trust-scan
+```
+
+Add `-g` to install for all projects.
+
+### Manual installation
+
 Download or clone this repository. From its root, copy [`SKILL.md`](SKILL.md) into a `repo-trust-scan` directory under your agent’s skills directory. For agents that read `~/.agents/skills`:
 
 ```sh

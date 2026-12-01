@@ -22,3 +22,7 @@ Ask your agent:
 Omit the path to scan the current workspace. In agents that support `/skill:` commands, use `/skill:repo-trust-scan`.
 
 This is a static triage, not a vulnerability or dependency audit. A clean verdict means the scan found no obvious malicious behavior in the files it inspected; it does not establish that the repository is safe.
+
+## License
+
+[MIT](LICENSE)
